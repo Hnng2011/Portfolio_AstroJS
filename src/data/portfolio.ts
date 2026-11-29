@@ -47,7 +47,7 @@ export const projects: Project[] = [
 		index: '01',
 		title: 'UBIW Studio',
 		type: 'Frontend Engineer / Team site',
-		year: 'Sep 2026 - Present',
+		year: 'Launched Sep 2026',
 		summary:
 			'The site of UBIW Studio, a product team of seven friends from HCMUS. I built it end to end: a Next.js site with an interactive WebGL room where each member is introduced through their desk, machines and photos.',
 		tags: ['Next.js', 'WebGL'],
@@ -78,8 +78,37 @@ export const projects: Project[] = [
 	},
 	{
 		index: '02',
+		title: 'Mẫu Ơi',
+		type: 'Frontend Engineer / UBIW Studio',
+		year: 'Launched Nov 2026',
+		summary:
+			'A job board for models in Vietnam that gathers casting calls from social media into one search, built for phones. Made with the UBIW Studio team; I did most of the frontend: the redesign, job cards with a model drawn for each post, the area map, and the SEO that brings visitors in.',
+		tags: ['Astro', 'Cloudflare Workers'],
+		url: 'https://mauoi.vn/',
+		image: '/work/mauoi.webp',
+		notes: [{ text: 'a model dressed for each job', at: [76, 91], from: [70, 86], to: [62, 74] }],
+		status: 'Live Project',
+		caseStudy: {
+			challenge:
+				'Casting calls for make-up, hair and nail models are buried in busy social media groups. Young models on their phones need to find a shoot near them today and see the pay at a glance.',
+			approach: [
+				"Rebuilt the site on Astro and Cloudflare Workers, loading jobs from the team's Go backend on each request, with every filter in a clean URL",
+				'Designed job cards around the work itself, each with an illustrated model dressed layer by layer for that post, plus a map of where the jobs are',
+				'Made it findable: indexed landing pages per service and area, split sitemaps, JSON-LD, IndexNow and a Q&A built on real pay numbers',
+			],
+			outcome:
+				'Live at mauoi.vn with nearly 30,000 posts gathered (Nov 2026). Subsetting the fonts lifted the mobile Lighthouse performance score from 88 to 98.',
+			metrics: [
+				{ label: 'Stack', value: 'Astro + Workers' },
+				{ label: 'Team', value: 'UBIW Studio' },
+				{ label: 'Link', value: 'mauoi.vn' },
+			],
+		},
+	},
+	{
+		index: '03',
 		title: 'Offer Module',
-		type: 'Frontend Engineer / TGM Research',
+		type: 'Full-stack Developer / TGM Research',
 		year: 'Jul 2025 - Present',
 		summary:
 			'An internal operations module and an external client portal for a market research company. I build pricing modules and multi-role features, refactor legacy code, and guard every release with unit and end-to-end tests.',
@@ -108,7 +137,7 @@ export const projects: Project[] = [
 		},
 	},
 	{
-		index: '03',
+		index: '04',
 		title: 'Formo',
 		type: 'Full-stack Developer / Web3 analytics',
 		year: 'Feb 2025 - Jun 2025',
@@ -132,35 +161,6 @@ export const projects: Project[] = [
 				{ label: 'Role', value: 'Full-stack' },
 				{ label: 'Data', value: 'Tinybird + Supabase' },
 				{ label: 'Link', value: 'formo.so' },
-			],
-		},
-	},
-	{
-		index: '04',
-		title: 'Jigger Mixology',
-		type: 'F&B consulting website',
-		year: 'Independent project',
-		summary:
-			'The website of an F&B consulting business. I structured the offer, built the responsive Astro site, and shaped the catalogue and project pages so consulting, training and cafe setup each read at a glance.',
-		tags: ['Astro', 'Responsive UI'],
-		url: 'https://jiggermixology.com/',
-		image: '/work/jigger-mixology.webp',
-		video: '/work/jigger-mixology.mp4',
-		notes: [{ text: 'three service lines up front', at: [22, 88], from: [24, 82], to: [22, 62] }],
-		caseStudy: {
-			challenge:
-				'An F&B consultancy needed a fast website that makes consulting, training and cafe-setup services clear within seconds.',
-			approach: [
-				'Organised the site around the three service lines',
-				'Built a responsive Astro site with a catalogue and a project showcase',
-				'Kept pages light for visitors arriving on phones',
-			],
-			outcome:
-				'Live at jiggermixology.com, scoring 96 for accessibility, 100 for best practices and 92 for SEO in Lighthouse, with almost no layout shift (CLS 0.009 on mobile, Oct 2026).',
-			metrics: [
-				{ label: 'Stack', value: 'Astro' },
-				{ label: 'Type', value: 'Independent' },
-				{ label: 'Link', value: 'jiggermixology.com' },
 			],
 		},
 	},
@@ -205,8 +205,16 @@ export interface ArchiveProject {
 	tags: string[];
 }
 
-// Earlier work whose products have shut down: listed for the record, kept off the main solar system.
+// Earlier and side work: listed for the record, kept off the main solar system.
 export const archive: ArchiveProject[] = [
+	{
+		title: 'Jigger Mixology',
+		type: 'F&B consulting website',
+		year: 'Independent project',
+		summary:
+			'The website of an F&B consulting business. I structured the offer, built the responsive Astro site, and shaped the catalogue and project pages so consulting, training and cafe setup each read at a glance.',
+		tags: ['Astro', 'Responsive UI'],
+	},
 	{
 		title: 'Ubiw',
 		type: 'Frontend Engineer / Web3 DApp',
@@ -235,7 +243,7 @@ export const archive: ArchiveProject[] = [
 
 export const experiences = [
 	{
-		role: 'Frontend Developer',
+		role: 'Full-Stack Developer (Frontend focus)',
 		company: 'TGM Research',
 		period: 'Jul 2025 - Present',
 		detail:
@@ -249,21 +257,21 @@ export const experiences = [
 			'Run outsource projects end to end: requirement breakdown, UI direction, implementation, flow testing, deployment, and release support.',
 	},
 	{
-		role: 'Software Engineer',
+		role: 'Full-Stack Developer (Frontend focus)',
 		company: 'Formo',
 		period: 'Feb 2025 - Jun 2025',
 		detail:
 			'Build full-stack features for a Web3 analytics platform — reusable UI, Supabase schemas, real-time pipelines, payments, and access control.',
 	},
 	{
-		role: 'Software Engineer',
+		role: 'Frontend Engineer',
 		company: 'Burning Bros',
 		period: 'Aug 2024 - Feb 2025',
 		detail:
 			'Implement localization, responsive UI, and production fixes; support legacy migration alongside UX/UI and product teams.',
 	},
 	{
-		role: 'Frontend Developer',
+		role: 'Frontend Engineer (Freelance)',
 		company: 'AZ Solution',
 		period: 'Sep 2023 - Feb 2024',
 		detail:
