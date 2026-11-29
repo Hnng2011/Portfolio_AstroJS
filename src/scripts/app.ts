@@ -209,10 +209,17 @@ function flipIn(article: HTMLElement, from: DOMRect | null) {
 	});
 }
 
+// Data saver on, or a 2G/3G connection: the case shows its poster and the recording waits for a tap on play.
+// Read on each open, since the connection can change during a visit (Chromium only; elsewhere videos autoplay).
+function slowNetwork() {
+	const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+	return !!c && (c.saveData === true || ['slow-2g', '2g', '3g'].includes(c.effectiveType ?? ''));
+}
+
 function playVideo(article: HTMLElement) {
 	const video = article.querySelector<HTMLVideoElement>('[data-video]');
 	if (!video) return;
-	if (reduced) {
+	if (reduced || slowNetwork()) {
 		video.controls = true;
 		return;
 	}
