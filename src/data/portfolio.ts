@@ -82,7 +82,7 @@ export const projects: Project[] = [
 		type: 'Frontend Engineer / UBIW Studio',
 		year: 'Launched Nov 2026',
 		summary:
-			'A job board for models in Vietnam that gathers casting calls from social media into one search, built for phones. Made with the UBIW Studio team; I did most of the frontend: the redesign, job cards with a model drawn for each post, the area map, and the SEO that brings visitors in.',
+			'A job board for models in Vietnam that gathers casting calls from social media into one search, built for phones. I led the frontend: the redesign, job cards with a model drawn for each post, the area map, and the SEO that brings visitors in.',
 		tags: ['Astro', 'Cloudflare Workers'],
 		url: 'https://mauoi.vn/',
 		image: '/work/mauoi.webp',
