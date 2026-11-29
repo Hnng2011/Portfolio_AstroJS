@@ -86,6 +86,7 @@ export const projects: Project[] = [
 		tags: ['Astro', 'Cloudflare Workers'],
 		url: 'https://mauoi.vn/',
 		image: '/work/mauoi.webp',
+		video: '/work/mauoi.mp4',
 		notes: [{ text: 'a model dressed for each job', at: [76, 91], from: [70, 86], to: [62, 74] }],
 		status: 'Live Project',
 		caseStudy: {
