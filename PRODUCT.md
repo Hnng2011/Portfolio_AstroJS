@@ -20,9 +20,9 @@ Recruiters and hiring managers filling frontend roles (confirmed by the owner, 2
 
 ## Content
 
-- Seven projects with case studies (challenge, approach, outcome, metrics) in `src/data/portfolio.ts`. Facts there are the owner's; do not add metrics, clients or claims.
+- Six projects in the solar system, each with a case study (challenge, approach, outcome, metrics) in `src/data/portfolio.ts`. Facts there are the owner's; do not add metrics, clients or claims.
 - Five roles of work experience, a skills list, and contact links (email, GitHub, LinkedIn).
-- Project images: screenshots of the live sites (Formo, Jigger Mixology, NYMUSICKR, UBIW Studio), taken 2026-10-22 at the owner's request, in `public/work/`; Mẫu Ơi (mauoi.vn, a UBIW Studio team project, added 2026-11-30 from its repo at D:/LuvMatch/mauoi) likewise, with a screen recording made the same day. Projects without a reachable site (Offer Module, Ubiw, Boxx Circle, Splitting Me) show a rough hand-drawn sketch of their kind of interface, never an invented screenshot.
+- Project images: screenshots of the live sites (Formo, Jigger Mixology, NYMUSICKR, UBIW Studio), taken 2026-10-22 at the owner's request, in `public/work/`; Mẫu Ơi (mauoi.vn, a UBIW Studio team project, added 2026-11-30 from its repo at D:/LuvMatch/mauoi) likewise, with a screen recording made the same day. Tell the Wind (tellthe.win, Gửi Gió, a UBIW Studio product the owner builds, from its repo `gui-gio`) was added 2026-12-03 at the owner's request, with a screenshot and recording of the live site in English. Projects without a reachable site (Offer Module, Ubiw, Boxx Circle, Splitting Me) show a rough hand-drawn sketch of their kind of interface, never an invented screenshot.
 - UBIW Studio is English only.
 - Eight projects, including UBIW Studio (ubiw.space), the team site the owner builds.
 

@@ -163,6 +163,8 @@ const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
 
 export class Solar {
 	readonly count: number;
+	// Angle between neighbouring planets on their orbits.
+	private readonly spread: number;
 	private ctx: CanvasRenderingContext2D;
 	private w = 1;
 	private h = 1;
@@ -212,6 +214,9 @@ export class Solar {
 		private sunLabel?: HTMLElement,
 	) {
 		this.count = count;
+		// Each planet sits 3/count of a turn past the last. When count is a multiple of 3 that step would
+		// stack planets on the same few angles (six give two lines), so then the golden angle spreads them.
+		this.spread = count % 3 ? (3 / count) * TAU : Math.PI * (3 - Math.sqrt(5));
 		this.ctx = canvas.getContext('2d')!;
 	}
 
@@ -1247,7 +1252,7 @@ export class Solar {
 		for (let i = 0; i < this.count; i++) {
 			const look = LOOKS[i % LOOKS.length];
 			const r = this.orbitRadius(i) * (0.35 + 0.65 * e);
-			const th = ((i * 3) / this.count) * TAU + f.time * TUNING.spin + f.yaw;
+			const th = i * this.spread + f.time * TUNING.spin + f.yaw;
 			const p = this.place(r, th, f.leanX, f.leanY);
 			const appear = Math.min(1, Math.max(0, e * 1.6 - 0.25 - i * 0.07));
 			const grow = 1 - Math.pow(1 - appear, 3);
