@@ -196,6 +196,39 @@ export const projects: Project[] = [
 			],
 		},
 	},
+	{
+		index: '06',
+		title: 'Tell the Wind',
+		type: 'Frontend Engineer / UBIW Studio',
+		year: 'Launched Nov 2026',
+		summary:
+			'Gửi Gió, an anonymous letter app by UBIW Studio: a 3D hill of dandelions where every flower is a letter sent without a name. I built the Three.js scene, the Blender assets baked into sprites, and the quality tiers that keep it smooth on phones.',
+		tags: ['Three.js', 'Blender'],
+		url: 'https://tellthe.win/',
+		image: '/work/tell-the-wind.webp',
+		video: '/work/tell-the-wind.mp4',
+		notes: [
+			{ text: 'the pouch: a Blender render', at: [18, 60], from: [22, 66], to: [29, 76] },
+			{ text: 'every flower is an unsigned letter', at: [68, 88], from: [75, 82], to: [78, 69] },
+		],
+		status: 'Live Project',
+		caseStudy: {
+			challenge:
+				'Give people a place to send what they never said, with no name attached, and make opening a letter feel like blowing on a dandelion rather than clicking a link, on phones as much as laptops.',
+			approach: [
+				'Built a Three.js dandelion hill in plain JavaScript on Vite: each flower is a letter, and blowing it open plays 30 seconds of the song its sender picked',
+				'Modelled the dandelions, the pouch and the clouds in Blender and baked them into WebP sprites, so the 3D detail costs no extra GPU',
+				'Picked a quality tier from the device on arrival, then shed load step by step whenever the frame rate held below about 54 fps',
+			],
+			outcome:
+				'Live at tellthe.win in five languages on Cloudflare Workers, with Playwright runs in Chromium and WebKit at phone and desktop sizes.',
+			metrics: [
+				{ label: 'Stack', value: 'Three.js + Vite' },
+				{ label: 'Hosting', value: 'Cloudflare Workers' },
+				{ label: 'Link', value: 'tellthe.win' },
+			],
+		},
+	},
 ];
 
 export interface ArchiveProject {
